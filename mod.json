@@ -1,0 +1,64 @@
+{
+  "$schema": "../config-schema.json",
+  "name": "Durability Multiplier",
+  "description": "Multiplies max durability of weapons and armor by item tier. 1 = vanilla. Capped at 255. Throwing weapons are left alone. Requires D2RMM",
+  "author": "Lothrazar",
+  "version": "1.0",
+  "config": [
+    {
+      "id": "normalArmorMultiplier",
+      "type": "number",
+      "name": "Normal Armor Multiplier",
+      "description": "1 = vanilla. Max durability of normal armor, helms, shields, gloves, belts and boots is multiplied by this (capped at 255)",
+      "defaultValue": 1,
+      "minValue": 1,
+      "maxValue": 25
+    },
+    {
+      "id": "exceptionalArmorMultiplier",
+      "type": "number",
+      "name": "Exceptional Armor Multiplier",
+      "description": "1 = vanilla. Max durability of exceptional armor is multiplied by this (capped at 255)",
+      "defaultValue": 2,
+      "minValue": 1,
+      "maxValue": 25
+    },
+    {
+      "id": "eliteArmorMultiplier",
+      "type": "number",
+      "name": "Elite Armor Multiplier",
+      "description": "1 = vanilla. Max durability of elite armor is multiplied by this (capped at 255)",
+      "defaultValue": 5,
+      "minValue": 1,
+      "maxValue": 25
+    },
+	
+    {
+      "id": "normalWeaponMultiplier",
+      "type": "number",
+      "name": "Normal Weapon Multiplier",
+      "description": "1 = vanilla. Max durability of normal melee weapons is multiplied by this (capped at 255)",
+      "defaultValue": 1,
+      "minValue": 1,
+      "maxValue": 25
+    },
+    {
+      "id": "exceptionalWeaponMultiplier",
+      "type": "number",
+      "name": "Exceptional Weapon Multiplier",
+      "description": "1 = vanilla. Max durability of exceptional melee weapons is multiplied by this (capped at 255)",
+      "defaultValue": 2,
+      "minValue": 1,
+      "maxValue": 25
+    },
+    {
+      "id": "eliteWeaponMultiplier",
+      "type": "number",
+      "name": "Elite Weapon Multiplier",
+      "description": "1 = vanilla. Max durability of elite melee weapons is multiplied by this (capped at 255)",
+      "defaultValue": 5,
+      "minValue": 1,
+      "maxValue": 25
+    }
+  ]
+}
